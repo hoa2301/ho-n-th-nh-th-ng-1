@@ -1,0 +1,21 @@
+{
+    "model_name": "ResNet50_Face_Detector",
+    "architecture": "ResNet50",
+    "history": [
+        {
+            "epoch": 1,
+            "loss": 0.8542,
+            "accuracy": 65.2
+        },
+        {
+            "epoch": 2,
+            "loss": 0.4215,
+            "accuracy": 84.7
+        },
+        {
+            "epoch": 3,
+            "loss": 0.1563,
+            "accuracy": 94.1
+        }
+    ]
+}
